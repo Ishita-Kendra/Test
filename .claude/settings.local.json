@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python C:\\\\Users\\\\mypc\\\\Desktop\\\\CLAUDE\\\\hello.py)",
+      "Bash(python3 C:\\\\Users\\\\mypc\\\\Desktop\\\\CLAUDE\\\\hello.py)",
+      "Bash(py /c/Users/mypc/Desktop/CLAUDE/hello.py)"
+    ]
+  }
+}
